@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javed's Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+            color: #f1f1f1;
+            line-height: 1.6;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 30px 0;
+        }
+
+        .portfolio {
+            background: rgba(0, 0, 0, 0.8);
+            border-radius: 16px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+            max-width: 1200px;
+            width: 90%;
+            padding: 30px 20px;
+            display: flex;
+            flex-direction: row;
+            position: relative;
+        }
+
+        .resume-button,
+        .know-more-button {
+            position: absolute;
+            top: 20px;
+            padding: 10px 20px;
+            color: white;
+            text-decoration: none;
+            font-size: 1rem;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: background 0.3s ease;
+        }
+
+        .resume-button {
+            right: 140px;
+            background: #1e3c72;
+        }
+
+        .resume-button:hover {
+            background: #2a5298;
+        }
+
+        .know-more-button {
+            right: 20px;
+            background: #2a5298;
+        }
+
+        .know-more-button:hover {
+            background: #1e3c72;
+        }
+
+        .left-section {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .left-section img {
+            border-radius: 50%;
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.6);
+            margin-bottom: 20px;
+        }
+
+        .left-section h2 {
+            font-size: 2rem;
+            color: #00bfff;
+            margin-bottom: 10px;
+        }
+
+        .left-section p {
+            font-size: 1rem;
+            text-align: center;
+            color: #ccc;
+        }
+
+        .right-section {
+            flex: 2;
+            padding: 20px;
+        }
+
+        .section {
+            margin-bottom: 20px;
+        }
+
+        .section h3 {
+            font-size: 1.5rem;
+            color: #00bfff;
+            margin-bottom: 10px;
+        }
+
+        .skills-list,
+        .education-list {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .skills-list li,
+        .education-list li {
+            background: #1c1c1c;
+            margin: 5px 0;
+            padding: 10px;
+            border-left: 4px solid #00bfff;
+            border-radius: 5px;
+            color: #eee;
+        }
+
+        a {
+            color: #00bfff;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        footer p {
+            color: #ccc;
+            font-size: 1rem;
+        }
+
+        footer a {
+            color: #00bfff;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="portfolio">
+        <a href="https://drive.google.com/file/d/1uIGrfp9dWmkCjMH5aZRcbiHSgAoDWA00/view?usp=drive_link" class="resume-button" target="_blank">My Resume</a>
+
+        <div class="left-section">
+    <img src="JK.jpg" alt="Javed's Picture">
+    <h2>Javed Khan</h2>
+    <p>Full-Stack Java Developer | AI-ML Enthusiast</p>
+    <p>Graduated in B.Sc (Computer Science)</p>
+    <p>Exploring AI & ML with IIT Ropar Online Course</p>
+</div>
+
+
+        <div class="right-section">
+            <div class="section">
+                <h3>About Me</h3>
+                <p>Ambitious and results-oriented Java Full Stack Developer / Java Developer with strong, hands
+on experience in Java, Spring Boot, Hibernate, RESTful API design, and MySQL. Adept at
+developing scalable and reliable backend systems and dynamic web applications. Seeking a
+Junior Developer role to contribute technical expertise and grow into a Senior Developer
+position through teamwork and continuous learning.
+</p>
+            </div>
+
+            <div class="section">
+                <h3>Skills</h3>
+                <ul class="skills-list">
+                    <li>Java, SQL, JavaScript</li>
+                    <li>Spring Boot, Hibernate</li>
+                    <li>HTML, CSS, REST API</li>
+                    <li>MySQL</li>
+                    <li>Git, Maven, Postman</li>
+                    <li>Full-Stack Java Developer</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h3>Education</h3>
+                <ul class="education-list">
+                    <li>B.Sc (Computer Science)-SGM College Karad</li>
+                    <li>Java Full-Stack Development - Symbiosis Skills & Professional University (Capgemini)</li>
+                    <li>Exploring AI & ML with IIT Ropar Online Course</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h3>Contact Me</h3>
+                <p>Email: <a href="mailto:jk415340@gmail.com">jk415340@gmail.com</a></p>
+                <p>LinkedIn: <a href="https://www.linkedin.com/in/javed-khan-developer/" target="_blank">https://www.linkedin.com/in/javed-khan-developer/</a></p>
+                <p>GitHub: <a href="https://github.com/JKDEVELOPER415340">https://github.com/JKDEVELOPER415340</a></p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+
+
